@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "DuranSkip Video",
+  "version": "1.1",
+  "description": "Salta cualquier video a 3 segundos antes del final con un clic.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  }
+}

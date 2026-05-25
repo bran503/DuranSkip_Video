@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 220px;
+      background: #12121c;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 16px;
+    }
+    h2 {
+      color: #78b4ff;
+      font-size: 16px;
+      margin-bottom: 4px;
+      text-align: center;
+    }
+    p {
+      color: #aaa;
+      font-size: 11px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 11px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    button:hover { background: #2563eb; }
+    button:active { background: #1d4ed8; }
+    #status {
+      margin-top: 10px;
+      font-size: 11px;
+      text-align: center;
+      color: #78c87a;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h2>⏭ DuranSkip Video</h2>
+  <p>Salta el video a 3 seg del final</p>
+  <button id="skipBtn">⏩ Completar video ahora</button>
+  <div id="status">Listo.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
